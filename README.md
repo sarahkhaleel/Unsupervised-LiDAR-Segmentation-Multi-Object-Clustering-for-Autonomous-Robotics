@@ -1,0 +1,2 @@
+# Unsupervised-LiDAR-Segmentation-Multi-Object-Clustering-for-Autonomous-Robotics
+This project implements Unsupervised K-Means Clustering to segment raw LiDAR sensor data for robotics. Using Python and Inertia (WCSS), it dynamically identifies the optimal number of objects via the Elbow Method. It demonstrates how robots transform 2D/3D point clouds into actionable obstacle detection for navigation.
